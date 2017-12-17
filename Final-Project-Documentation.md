@@ -2,8 +2,8 @@ My final project for Languages, created in Processing, is titled wINdows.
 
 [Sketch Link](https://drive.google.com/file/d/1ikA0YJxGzyaHpZr85fFn3e5fd2wZ4a16/view?usp=sharing)
 download zip - unzip it, put data file into Final_John_wINdows so it is in the same folder as the .pde
--uses minim audio library
--and processing video library
+must download and use minim audio library 
+must download and use processing video library
 
 wINdows starts as an external view / of a building with 6 different windows visible. As you roll the mouse over each window you can see a change in the graphic prompting you to engage with that window. By clicking on any of the windows you will enter into that room where you will find varying scenes / rooms / environments. Each one of these rooms represents a different aspect of my internal process / psyche. Some of them are places that you may not want to look or feel like you shouldn't look, some of them are relatively friendly and unassuming. Some are past or new works that relate to my history or current experiences. 
 By entering into each one of these rooms you are required to go through and continue to click throughout in order to end up back on the outside of the building. There is no back button to just come back out (though some rooms are very short and only have one frame / experience). Once you have gone through all of the rooms you will be brought to a final "party" state where I thank you for coming and ask if you'd like to look again.
