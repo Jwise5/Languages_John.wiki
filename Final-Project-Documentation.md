@@ -19,6 +19,6 @@ pic documentation
 ![](/Jwise5/Languages_John/blob/master/Final%20Project%20Documentation/chess%20screen.png)
 ![Kitchen](/Jwise5/Languages_John/blob/master/Final%20Project%20Documentation/Kitchen.png)
 ![ETherapist waiting room](/Jwise5/Languages_John/blob/master/Final%20Project%20Documentation/couch.png)
-![kitchen](src="/Jwise5/Languages_John/blob/master/Final%20Project%20Documentation/Kitchen.png)
+
 ![therapist office](/Jwise5/Languages_John/blob/master/Midterm_John_ETherapist3/data/glass.png)
 
