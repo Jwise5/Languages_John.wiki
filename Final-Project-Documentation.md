@@ -15,15 +15,8 @@ pic documentation
 
 [Link to documentation - pics & videos used in sketch](https://drive.google.com/drive/folders/1KQ4w1Ylx2jFN5bGhZk00i5hsLr2Kfl2x)
 
-![image 1](/Jwise5/Languages_John/blob/master/Midterm_John_ETherapist3/data/glass.png)
-![outside view](https://photos.app.goo.gl/mhxP1u85RXL55cuL2)
-![chess with self](https://photos.app.goo.gl/axHk0lqnJrGYDfvg1)
-![therapists office](https://photos.app.goo.gl/JHNuK9pZiVoYYgiq2)
-![hang in there cat](https://photos.app.goo.gl/VK0LPkGhs5R2h5ro2)
-![Buff in the kitchen / "lets get nutritious"](https://photos.app.goo.gl/1bllGYunSECtRdc53)
-![video room](https://photos.app.goo.gl/vwbp1zVUWDAkhk1h2)
-![still 1 from video](https://photos.app.goo.gl/fSTqXsneatUlTmaC2)
-![still 2 from video](https://photos.app.goo.gl/iThI0kwqCUn9X9Vu2)
-![still 3 from video](https://photos.app.goo.gl/dgXRVTJ6B1J096OV2)
-![still from meditation](https://photos.app.goo.gl/Mg5sQVMVrsMR4hxK2)
-![sexy room](https://photos.app.goo.gl/YkqlBAZK96VJjbmk1)
+![Outside view](/Jwise5/Languages_John/blob/master/Final%20Project%20Documentation/brick.png)
+![](/Jwise5/Languages_John/blob/master/Final%20Project%20Documentation/chess%20screen.png)
+![kitchen](src="/Jwise5/Languages_John/blob/master/Final%20Project%20Documentation/Kitchen.png)
+![therapist office](/Jwise5/Languages_John/blob/master/Midterm_John_ETherapist3/data/glass.png)
+
