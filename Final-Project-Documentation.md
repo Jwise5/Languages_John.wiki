@@ -15,6 +15,7 @@ pic documentation
 
 [Link to documentation - pics & videos used in sketch](https://drive.google.com/drive/folders/1KQ4w1Ylx2jFN5bGhZk00i5hsLr2Kfl2x)
 
+![image 1](/Jwise5/Languages_John/blob/master/Midterm_John_ETherapist3/data/glass.png)
 ![outside view](https://photos.app.goo.gl/mhxP1u85RXL55cuL2)
 ![chess with self](https://photos.app.goo.gl/axHk0lqnJrGYDfvg1)
 ![therapists office](https://photos.app.goo.gl/JHNuK9pZiVoYYgiq2)
