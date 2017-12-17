@@ -16,9 +16,13 @@ pic documentation
 [Link to documentation - pics & videos used in sketch](https://drive.google.com/drive/folders/1KQ4w1Ylx2jFN5bGhZk00i5hsLr2Kfl2x)
 
 ![Outside view](/Jwise5/Languages_John/blob/master/Final%20Project%20Documentation/brick.png)
+![sexy room](/Jwise5/Languages_John/blob/master/Final%20Project%20Documentation/Screen%20Shot%202017-12-16%20at%2010.30.47%20PM.png)
+![TV room](/Jwise5/Languages_John/blob/master/Final%20Project%20Documentation/Screen%20Shot%202017-12-16%20at%2010.22.20%20PM.png)
+![video still 1](/Jwise5/Languages_John/blob/master/Final%20Project%20Documentation/Screen%20Shot%202017-12-16%20at%2010.22.49%20PM.png)
+![video still 2](/Jwise5/Languages_John/blob/master/Final%20Project%20Documentation/Screen%20Shot%202017-12-16%20at%2010.23.08%20PM.png)
+![video still 3](/Jwise5/Languages_John/blob/master/Final%20Project%20Documentation/Screen%20Shot%202017-12-16%20at%2010.23.24%20PM.png)
 ![](/Jwise5/Languages_John/blob/master/Final%20Project%20Documentation/chess%20screen.png)
 ![Kitchen](/Jwise5/Languages_John/blob/master/Final%20Project%20Documentation/Kitchen.png)
 ![ETherapist waiting room](/Jwise5/Languages_John/blob/master/Final%20Project%20Documentation/couch.png)
-
 ![therapist office](/Jwise5/Languages_John/blob/master/Midterm_John_ETherapist3/data/glass.png)
-
+![hang in there!](/Jwise5/Languages_John/blob/master/Final%20Project%20Documentation/hit2.png)
