@@ -9,3 +9,16 @@ By entering into each one of these rooms you are required to go through and cont
 Evaluation: Most people interacted with my piece as I had expected and wanted. I chose to include headphones to have a more immersive audio experience as opposed to trying to compete with all of the other sounds in the room. One or two people didn't notice the headphones regardless of the note saying "use headphones" and audio is definitely a key component in my piece. I did receive a note that some folks would have liked a back button in each room as opposed to having to go through the various options. Though I understand that note and desire it was an intentional choice to not include a back option.
 In working on this piece more (which I will) I will include a timer to change states from the video in the second room so that the viewer does not need to click once the screen turns black. I would also build some of the rooms out a bit more, there is relatively unending freedom to how much I could include and how intricate the rooms could become but I would add specifically to the 5th and 6th rooms, with the 5th room having more in the way of a background (though not much more) and the 6th room having more interactivity other than a roll over sound and graphic.
 
+pic documentation
+
+![external view](https://drive.google.com/drive/folders/1KQ4w1Ylx2jFN5bGhZk00i5hsLr2Kfl2x)
+![Playing chess with self](https://drive.google.com/drive/folders/1KQ4w1Ylx2jFN5bGhZk00i5hsLr2Kfl2x)
+![Therapist's office](https://drive.google.com/drive/folders/1KQ4w1Ylx2jFN5bGhZk00i5hsLr2Kfl2x)
+![hang in there cat](https://drive.google.com/drive/folders/1KQ4w1Ylx2jFN5bGhZk00i5hsLr2Kfl2x)
+![Buff me in kitchen "lets get nutritious"](https://drive.google.com/drive/folders/1KQ4w1Ylx2jFN5bGhZk00i5hsLr2Kfl2x)
+![Video room](https://drive.google.com/drive/folders/1KQ4w1Ylx2jFN5bGhZk00i5hsLr2Kfl2x)
+![still 1 from video](https://drive.google.com/drive/folders/1KQ4w1Ylx2jFN5bGhZk00i5hsLr2Kfl2x)
+![still 2 from video](https://drive.google.com/drive/folders/1KQ4w1Ylx2jFN5bGhZk00i5hsLr2Kfl2x)
+![still 3 from video](https://drive.google.com/drive/folders/1KQ4w1Ylx2jFN5bGhZk00i5hsLr2Kfl2x)
+![still from meditation](https://drive.google.com/drive/folders/1KQ4w1Ylx2jFN5bGhZk00i5hsLr2Kfl2x)
+![Sexy room](https://drive.google.com/drive/folders/1KQ4w1Ylx2jFN5bGhZk00i5hsLr2Kfl2x)
